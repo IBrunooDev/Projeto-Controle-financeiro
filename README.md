@@ -1,5 +1,21 @@
-# Valtrix V5.4
 
+<h1 align="center">✨ Valtrix ✨</h1>
+
+<p align="center">
+  <strong>Página de links moderna e profissional</strong> com design glassmorphism, gradientes e animações suaves
+</p>
+
+<p align="center">
+  <a href="https://valtrix-fawn.vercel.app/">🌐 Ver ao vivo</a>
+</p>
+
+## 📸 Preview
+
+<p align="center">
+<img width="1352" height="602" alt="image" src="https://github.com/user-attachments/assets/bb474bdf-9116-470d-b350-2fca0f04439b" />
+</p>
+
+# Valtrix V5.4
 # A importância da IA nos estudos e no desenvolvimento de projetos
 
 A inteligência artificial se tornou uma grande aliada no aprendizado e no desenvolvimento de projetos. Durante meus estudos e a criação do Valtrix, utilizei a IA como ferramenta de apoio para tirar dúvidas, entender conceitos, encontrar soluções para problemas e melhorar meu código.
