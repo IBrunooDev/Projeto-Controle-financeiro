@@ -1,9 +1,6 @@
 
 <h1 align="center">✨ Valtrix ✨</h1>
 
-<p align="center">
-  <strong>Página de links moderna e profissional</strong> com design glassmorphism, gradientes e animações suaves
-</p>
 
 <p align="center">
   <a href="https://valtrix-fawn.vercel.app/">🌐 Ver ao vivo</a>
