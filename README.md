@@ -3,7 +3,7 @@
 
 
 <p align="center">
-  <a href="https://valtrix-fawn.vercel.app/">🌐 Ver ao vivo</a>
+  <a href="https://valtrixx.netlify.app/">🌐 Ver ao vivo</a>
 </p>
 
 ## 📸 Preview
